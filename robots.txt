@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmed1466126-cloud.github.io/farqon-medical/sitemap.xml
